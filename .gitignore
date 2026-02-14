@@ -1,0 +1,26 @@
+# Exclude utility scripts containing passwords
+_utils/
+tools_and_scripts/
+
+# Exclude backups and logs
+backups/
+*.log
+*.tmp
+
+# Exclude system files
+desktop.ini
+Thumbs.db
+.DS_Store
+
+# Exclude IDE settings
+.vscode/
+.idea/
+
+# Exclude python cache
+__pycache__/
+*.pyc
+
+# Local debug files
+debug_download/
+*_check.html
+*_check.js

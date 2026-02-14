@@ -1,0 +1,243 @@
+@charset "UTF-8";
+@import url("style.css");
+
+/* ====================================================
+   Medical-Chic Redesign Overrides
+   Ref: hari-nature.com
+   ==================================================== */
+
+:root {
+    /* Brand Colors */
+    --primary-color: #085640;
+    /* Deep Green (Trust/Medical) */
+    --primary-gold: #085640;
+    /* Override existing Gold to Green for consistency */
+    --accent-color: #E55C5C;
+    /* Coral Red (Conversion) */
+    --text-main: #333333;
+
+    /* Backgrounds */
+    --bg-light: #FFFFFF;
+    --bg-accent: #F0F4F9;
+    /* Light Blue-Grey for clinical clean feel */
+
+    /* Fonts */
+    --font-base: "Helvetica Neue", Arial, "Hiragino Kaku Gothic ProN", "Hiragino Sans", Meiryo, sans-serif;
+    --font-serif: "Yu Mincho", "YuMincho", "Hiragino Mincho ProN", "HGSMinchoE", serif;
+    --font-secondary: var(--font-serif);
+    /* Use Serif for Headings */
+}
+
+body {
+    color: var(--text-main);
+    background-color: #FAFAFA;
+}
+
+/* Typography Overrides */
+h1,
+h2,
+h3,
+.hero-title,
+.section-title,
+.nav-logo {
+    font-family: var(--font-serif) !important;
+    letter-spacing: 0.05em;
+}
+
+.section-title {
+    color: var(--primary-color);
+}
+
+.section-title::after {
+    background: var(--accent-color);
+    /* Red underline accent */
+    width: 40px;
+    height: 3px;
+}
+
+/* ====================================================
+   Header Redesign (Split Layout)
+   ==================================================== */
+.global-nav {
+    height: 90px;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.05);
+}
+
+.nav-container {
+    max-width: 1200px;
+    justify-content: space-between;
+    padding: 0 30px;
+}
+
+/* Navigation Links (Center) */
+.nav-links {
+    gap: 25px;
+}
+
+.nav-links li a {
+    font-weight: 500;
+    color: #444;
+    font-size: 0.95rem;
+    font-family: var(--font-base);
+    /* Keep Nav sans-serif for readability */
+}
+
+/* Header CTA (Right) */
+.nav-btn-link {
+    background: var(--accent-color) !important;
+    /* Red Button */
+    border-radius: 30px !important;
+    /* Rounded */
+    padding: 12px 30px !important;
+    font-weight: bold;
+    box-shadow: 0 5px 15px rgba(229, 92, 92, 0.3);
+    transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.nav-btn-link:hover {
+    background: #FF7070 !important;
+    transform: translateY(-2px);
+    box-shadow: 0 8px 20px rgba(229, 92, 92, 0.4);
+}
+
+/* ====================================================
+   Hero Section Redesign
+   ==================================================== */
+.hero {
+    height: 650px;
+    /* Taller */
+}
+
+.hero-overlay {
+    background: rgba(255, 255, 255, 0.95);
+    /* More opaque */
+    padding: 60px;
+    border-radius: 0;
+    /* Sharp or slight radius */
+    box-shadow: 0 20px 50px rgba(0, 0, 0, 0.1);
+    top: 50%;
+    left: 10%;
+    /* Left aligned */
+    transform: translateY(-50%);
+    width: 500px;
+    max-width: 90%;
+    text-align: left;
+    /* Left align text */
+}
+
+.hero-title {
+    color: var(--primary-color);
+    font-size: 2.6rem;
+    line-height: 1.5;
+    margin-bottom: 20px;
+}
+
+/* Keyword Tags */
+.hero-tags {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 20px;
+    flex-wrap: wrap;
+}
+
+.hero-tag-pill {
+    background: #eee;
+    color: #666;
+    padding: 5px 15px;
+    border-radius: 20px;
+    font-size: 0.85rem;
+    font-weight: bold;
+}
+
+/* ====================================================
+   Card Design Overrides (Soft Shadows)
+   ==================================================== */
+.staff-card,
+.blog-card,
+.nav-card,
+.menu-card {
+    border: none !important;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.05) !important;
+    border-radius: 12px !important;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+/* Lift Effect */
+.staff-card:hover,
+.blog-card:hover,
+.nav-card:hover {
+    transform: translateY(-8px) !important;
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.1) !important;
+}
+
+.nav-card-arrow {
+    color: var(--accent-color);
+}
+
+/* ====================================================
+   Mobile Sticky Footer (Start)
+   ==================================================== */
+@media (max-width: 768px) {
+    .global-nav {
+        height: 70px;
+        justify-content: space-between;
+    }
+
+    .nav-container {
+        padding: 0 15px;
+    }
+
+    .nav-btn-link.desktop-only {
+        display: none;
+    }
+
+    .hero-overlay {
+        left: 50%;
+        transform: translate(-50%, -50%);
+        width: 90%;
+        padding: 40px 20px;
+        text-align: center;
+    }
+
+    .hero-tags {
+        justify-content: center;
+    }
+
+    /* Sticky Footer Bar */
+    .sticky-footer-bar {
+        position: fixed;
+        bottom: 0;
+        left: 0;
+        width: 100%;
+        background: #fff;
+        display: flex;
+        z-index: 9999;
+        box-shadow: 0 -5px 20px rgba(0, 0, 0, 0.1);
+        padding-bottom: env(safe-area-inset-bottom);
+    }
+
+    .sticky-btn {
+        flex: 1;
+        padding: 15px 0;
+        text-align: center;
+        font-weight: bold;
+        text-decoration: none;
+        font-size: 0.9rem;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        gap: 5px;
+    }
+
+    .sticky-btn.line {
+        background: #fff;
+        color: #06c755;
+        border-top: 2px solid #06c755;
+    }
+
+    .sticky-btn.reserve {
+        background: var(--accent-color);
+        color: #fff;
+    }
+}

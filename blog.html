@@ -1,0 +1,483 @@
+<!DOCTYPE html>
+<html lang="ja">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="referrer" content="no-referrer">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ブログ | 美容整体ReLUMI</title>
+    <link rel="stylesheet" href="css/style.css?v=20260109_2313">
+    <!-- Inline Mobile Styles removed in favor of style.css -->
+
+    <!-- Google tag (gtag.js) -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-709ZJCF1RT"></script>
+    <script>
+        window.dataLayer = window.dataLayer || [];
+        function gtag() { dataLayer.push(arguments); }
+        gtag('js', new Date());
+
+        gtag('config', 'G-709ZJCF1RT');
+    </script>
+
+</head>
+
+<body class="bg-light-gray">
+    <nav class="global-nav">
+        <div class="nav-container">
+            <a href="index.html" class="nav-logo">美容整体 ReLUMI</a>
+            <ul class="nav-links">
+                <li><a href="index.html">ホーム</a></li>
+                <li><a href="concept.html">コンセプト</a></li>
+                <li><a href="menu.html">メニュー</a></li>
+                <li><a href="first_visit.html">初めての方へ</a></li>
+                <!-- <li><a href="voice.html">ビフォーアフター</a></li> -->
+                <li><a href="faq.html">よくある質問</a></li>
+                <li><a href="blog.html" class="active">ブログ</a></li>
+                <li><a href="https://l.salons.jp/reservations/create?shopId=9f9d6fe1-f322-4a07-8e58-96545ea62701&menuId=RSV0015"
+                        class="nav-btn-link js-reserve-link" target="_blank">ご予約</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Mobile Navigation Toggle (Hamburger) -->
+    <div class="mobile-menu-btn" id="mobile-menu-btn">
+        <span></span>
+        <span></span>
+        <span></span>
+    </div>
+
+    <!-- Mobile Menu Overlay -->
+    <div class="mobile-menu-overlay" id="mobile-menu-overlay">
+        <div class="mobile-menu-close" id="mobile-menu-close">&times;</div>
+        <ul class="mobile-menu-links">
+            <li><a href="index.html">ホーム</a></li>
+            <li><a href="concept.html">コンセプト</a></li>
+            <li><a href="menu.html">メニュー</a></li>
+            <li><a href="first_visit.html">初めての方へ</a></li>
+            <li><a href="voice.html">ビフォーアフター</a></li>
+            <li><a href="faq.html">よくある質問</a></li>
+            <li><a href="blog.html">ブログ</a></li>
+            <li><a href="https://l.salons.jp/reservations/create?shopId=9f9d6fe1-f322-4a07-8e58-96545ea62701&menuId=RSV0015"
+                    class="mobile-menu-reserve js-reserve-link" target="_blank">ご予約</a></li>
+        </ul>
+    </div>
+
+    <div class="page-header">
+        <h1>ブログ</h1>
+        <span class="page-header-en">BLOG & NEWS</span>
+    </div>
+
+    <div class="container blog-container">
+        <!-- Layout Wrapper for Sidebar + Main Content -->
+        <div class="blog-layout-wrapper">
+
+            <!-- Main Content Area -->
+            <main class="blog-main">
+
+
+                <!-- Category Tab Navigation (Scrollable) -->
+                <div class="category-tabs">
+                    <button class="category-tab active" data-category="all">すべて</button>
+                    <button class="category-tab" data-category="face">小顔・顔の歪み</button>
+                    <button class="category-tab" data-category="head">頭痛・眼精疲労・ヘッドスパ</button>
+                    <button class="category-tab" data-category="shoulder">肩こり・首こり</button>
+                    <button class="category-tab" data-category="waist">腰痛</button>
+                    <button class="category-tab" data-category="cold_bowel">冷え性・腸もみ</button>
+                    <button class="category-tab" data-category="body">骨盤・姿勢・猫背</button>
+                    <button class="category-tab" data-category="skin">美肌・毛穴</button>
+                    <button class="category-tab" data-category="food">栄養・食事</button>
+                    <button class="category-tab" data-category="health">睡眠・自律神経</button>
+                    <button class="category-tab" data-category="news">サロンからのお知らせ</button>
+                </div>
+
+                <!-- Blog List (Rendered by JS) -->
+                <div class="blog-grid" id="blog-grid">
+                    <!-- Javascript will load posts here -->
+                    <p style="text-align: center; padding: 40px; color: #666;">読み込み中...</p>
+                </div>
+
+                <!-- Pagination -->
+                <div class="pagination" id="pagination-container">
+                    <!-- Javascript will load pagination -->
+                </div>
+            </main>
+
+            <!-- Sidebar -->
+            <aside class="blog-sidebar">
+                <!-- Search Widget -->
+                <div class="sidebar-widget search-widget">
+                    <h3 class="widget-title">カテゴリーから探す</h3>
+                    <ul class="category-list">
+                        <li><a href="#" onclick="filterByCategory('face'); return false;">小顔・顔の歪み</a></li>
+                        <li><a href="#" onclick="filterByCategory('head'); return false;">頭痛・眼精疲労・ヘッドスパ</a></li>
+                        <li><a href="#" onclick="filterByCategory('shoulder'); return false;">肩こり・首こり</a></li>
+                        <li><a href="#" onclick="filterByCategory('waist'); return false;">腰痛</a></li>
+                        <li><a href="#" onclick="filterByCategory('cold_bowel'); return false;">冷え性・腸もみ</a></li>
+                        <li><a href="#" onclick="filterByCategory('body'); return false;">骨盤・姿勢・猫背</a></li>
+                        <li><a href="#" onclick="filterByCategory('skin'); return false;">美肌・毛穴</a></li>
+                        <li><a href="#" onclick="filterByCategory('food'); return false;">栄養・食事</a></li>
+                        <li><a href="#" onclick="filterByCategory('health'); return false;">睡眠・自律神経</a></li>
+                        <li><a href="#" onclick="filterByCategory('news'); return false;">サロンからのお知らせ</a></li>
+                    </ul>
+                </div>
+
+                <!-- Ranking Widget -->
+                <div class="sidebar-widget ranking-widget">
+                    <h3 class="widget-title">人気記事ランキング</h3>
+                    <div id="sidebar-ranking-list">
+                        <!-- Loaded by ranking_renderer.js -->
+                        <p style="font-size:0.9rem; color:#999; text-align:center;">集計中...</p>
+                    </div>
+                </div>
+            </aside>
+
+        </div>
+    </div>
+
+    </div>
+    </div>
+
+    <!-- CTA Section -->
+    <div class="container text-center" style="margin: 60px auto;">
+    </div>
+
+    <footer>
+        <div class="footer-inner container">
+            <div style="margin-bottom: 40px;">
+                <!-- Updated Store Name -->
+                <span class="footer-logo-text">美容整体 ReLUMI</span>
+            </div>
+
+            <div class="footer-info-grid">
+                <div class="info-item">
+                    <h4>アクセス</h4>
+                    <p>
+                        大阪府大阪市阿倍野区阿倍野筋1-5-31<br>
+                        アポロビル7F
+                    </p>
+                    <div class="footer-map-container">
+                        <iframe
+                            src="https://maps.google.com/maps?q=%E5%A4%A7%E9%98%AA%E5%BA%9C%E5%A4%A7%E9%98%AA%E5%B8%82%E9%98%BF%E5%80%8D%E9%87%8E%E5%8C%BA%E9%98%BF%E5%80%8D%E9%87%8E%E7%AD%8B1-5-31+%E3%82%A2%E3%83%9D%E3%83%AD%E3%83%93%E3%83%AB7F&t=&z=15&ie=UTF8&iwloc=&output=embed"
+                            frameborder="0" scrolling="no" marginheight="0" marginwidth="0"></iframe>
+                    </div>
+                </div>
+                <div class="info-item">
+                    <h4>営業時間</h4>
+                    <p>10:00 - 19:00<br>定休日なし</p>
+                    <div style="margin-top: 30px;">
+                        <h4 style="margin-bottom: 15px;">お問い合わせ</h4>
+                        <p>ご予約・お問い合わせはLINEから</p>
+                        <a href="https://lin.ee/PQLCJR0" target="_blank" class="btn-line"
+                            style="display:inline-flex; width: 100%; justify-content:center; align-items:center; height:50px; margin-top:10px; font-size:1rem;">LINEで質問する</a>
+                    </div>
+                </div>
+                <div class="info-item">
+                    <h4>公式インスタグラム</h4>
+                    <div class="footer-insta-container">
+                        <blockquote class="instagram-media"
+                            data-instgrm-permalink="https://www.instagram.com/relumi_tennoji/" data-instgrm-version="14"
+                            style=" background:#FFF; border:0; border-radius:3px; box-shadow:0 0 1px 0 rgba(0,0,0,0.5),0 1px 10px 0 rgba(0,0,0,0.15); margin: 1px; max-width:540px; min-width:326px; padding:0; width:99.375%; width:-webkit-calc(100% - 2px); width:calc(100% - 2px);">
+                            <div style="padding:16px;">
+                                <a href="https://www.instagram.com/relumi_tennoji/"
+                                    style=" background:#FFFFFF; line-height:0; padding:0 0; text-align:center; text-decoration:none; width:100%;"
+                                    target="_blank">
+                                    <div style=" display: flex; flex-direction: row; align-items: center;">
+                                        <div
+                                            style="background-color: #F4F4F4; border-radius: 50%; height: 40px; margin-right: 14px; width: 40px;">
+                                        </div>
+                                        <div
+                                            style="display: flex; flex-direction: column; flex-grow: 1; justify-content: center;">
+                                            <div
+                                                style=" background-color: #F4F4F4; border-radius: 4px; height: 14px; margin-bottom: 6px; width: 100px;">
+                                            </div>
+                                            <div
+                                                style=" background-color: #F4F4F4; border-radius: 4px; height: 14px; width: 60px;">
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div style="padding: 19% 0;"></div>
+                                    <div style="display:block; height:50px; margin:0 auto 12px; width:50px;"></div>
+                                    <div style="padding-top: 8px;">
+                                        <div
+                                            style=" color:#3897f0; font-family:Arial,sans-serif; font-size:14px; font-style:normal; font-weight:550; line-height:18px;">
+                                            View this post on Instagram</div>
+                                    </div>
+                                    <div style="padding: 12.5% 0;"></div>
+                                    <div
+                                        style="display: flex; flex-direction: row; margin-bottom: 14px; align-items: center;">
+                                        <div>
+                                            <div
+                                                style="background-color: #F4F4F4; border-radius: 50%; height: 12.5px; width: 12.5px; transform: translateX(0px) translateY(7px);">
+                                            </div>
+                                            <div
+                                                style="background-color: #F4F4F4; height: 12.5px; transform: rotate(-45deg) translateX(3px) translateY(1px); width: 12.5px; flex-grow: 0; margin-right: 14px; margin-left: 2px;">
+                                            </div>
+                                            <div
+                                                style="background-color: #F4F4F4; border-radius: 50%; height: 12.5px; width: 12.5px; transform: translateX(9px) translateY(-18px);">
+                                            </div>
+                                        </div>
+                                        <div style="margin-left: 8px;">
+                                            <div
+                                                style=" background-color: #F4F4F4; border-radius: 4px; height: 14px; width: 224px;">
+                                            </div>
+                                        </div>
+                                    </div>
+                                </a>
+                                <p
+                                    style=" color:#c9c8cd; font-family:Arial,sans-serif; font-size:14px; line-height:17px; margin-bottom:0; margin-top:8px; overflow:hidden; padding:8px 0 7px; text-align:center; text-overflow:ellipsis; white-space:nowrap;">
+                                    <a href="https://www.instagram.com/relumi_tennoji/"
+                                        style=" color:#c9c8cd; font-family:Arial,sans-serif; font-size:14px; font-style:normal; font-weight:normal; line-height:17px; text-decoration:none;"
+                                        target="_blank">A post shared by 美容整体 ReLUMI (@relumi_tennoji)</a>
+                                </p>
+                            </div>
+                        </blockquote>
+                        <script async src="//www.instagram.com/embed.js"></script>
+                    </div>
+                </div>
+            </div>
+
+            <p style="font-size: 0.75rem; color: #666;">&copy; ReLUMI All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <script src="js/blog_content.js?v=20260110_FIX"></script>
+    <script src="js/ranking_renderer_v3.js?v=20260109_101356"></script>
+    <script>
+        // Initialize posts from external file
+        const blogPosts = typeof RAW_POSTS !== 'undefined' ? RAW_POSTS : [];
+
+        const blogGrid = document.getElementById('blog-grid');
+        const paginationContainer = document.getElementById('pagination-container');
+        const ITEMS_PER_PAGE = 10;
+        let currentPage = 1;
+        let currentCategory = 'all';
+
+        // Initialize from URL Param
+        const urlParams = new URLSearchParams(window.location.search);
+        const catParam = urlParams.get('cat');
+        if (catParam) {
+            currentCategory = catParam;
+        }
+
+        // Set Active Tab on Load
+        document.addEventListener('DOMContentLoaded', () => {
+            document.querySelectorAll('.category-tab').forEach(btn => {
+                if (btn.dataset.category === currentCategory) {
+                    btn.classList.add('active');
+                } else {
+                    btn.classList.remove('active');
+                }
+            });
+        });
+
+        // Filter function
+        function filterByCategory(category) {
+            currentCategory = category;
+            currentPage = 1;
+
+            // Update Tab UI
+            document.querySelectorAll('.category-tab').forEach(btn => {
+                if (btn.dataset.category === category) {
+                    btn.classList.add('active');
+                } else {
+                    btn.classList.remove('active');
+                }
+            });
+
+            renderBlog(currentPage);
+        }
+
+        // Add event listeners to tabs
+        document.querySelectorAll('.category-tab').forEach(btn => {
+            btn.addEventListener('click', () => {
+                filterByCategory(btn.dataset.category);
+            });
+        });
+
+        function renderBlog(page) {
+            blogGrid.innerHTML = ''; // Clear current content
+
+            // 1. Filter posts first
+            let filteredPosts = blogPosts;
+            if (currentCategory !== 'all') {
+                filteredPosts = blogPosts.filter(post => post.category === currentCategory);
+            }
+
+            // 2. Paginate
+            const start = (page - 1) * ITEMS_PER_PAGE;
+            const end = start + ITEMS_PER_PAGE;
+            const pageItems = filteredPosts.slice(start, end);
+
+            if (pageItems.length === 0) {
+                blogGrid.innerHTML = '<p style="text-align:center; width:100%; padding:40px;">該当する記事はありません。</p>';
+                paginationContainer.innerHTML = '';
+                return;
+            }
+
+            // 3. Render Items
+            pageItems.forEach(post => {
+                const article = document.createElement('article');
+                article.className = 'blog-list-item'; // MATCHES CSS
+
+                // Extract ID
+                let postId = "";
+                const idMatch = post.link.match(/bid([a-zA-Z0-9]+)/);
+                if (idMatch) {
+                    postId = idMatch[1];
+                }
+
+                // Clean Title
+                let displayTitle = post.title
+                    .replace(/：\d{4}年\d{1,2}月\d{1,2}日.*$/, '')
+                    .replace(/｜.*/, '');
+
+                // Format Date
+                let dateStr = "2025/01/01";
+                if (post.date) {
+                    dateStr = post.date.split(' ')[0].replace(/-/g, '/');
+                }
+
+                // Image Logic
+                const hasImage = post.image_url && post.image_url.trim() !== "";
+                const imageHtml = hasImage ? `
+                    <div class="blog-list-thumb">
+                        <img src="${post.image_url}" 
+                             loading="lazy" 
+                             onerror="this.src='images/default_blog.jpg'"
+                             alt="${displayTitle}">
+                    </div>
+                ` : `
+                    <div class="blog-list-thumb">
+                         <img src="images/default_blog.jpg" loading="lazy" alt="No Image">
+                    </div>
+                `;
+
+                // Badge Class
+                const catClass = `badge-${post.category || 'general'}`;
+                const catName = (post.category || 'GENERAL').toUpperCase();
+
+                article.innerHTML = `
+                    <a href="blog-post.html?id=${postId}" class="blog-list-link">
+                        ${imageHtml}
+                        <div class="blog-list-content">
+                            <div class="blog-list-meta">
+                                <span class="blog-list-date">投稿日：${dateStr}</span>
+                            </div>
+                            <h2 class="blog-list-title">${displayTitle}</h2>
+                            <p class="blog-list-excerpt">${post.excerpt}</p>
+                        </div>
+                        <div class="blog-list-arrow"></div>
+                    </a>
+                `;
+                blogGrid.appendChild(article);
+            });
+
+            renderPagination(filteredPosts.length);
+
+            // Scroll to top
+            if (page > 1) {
+                const headerOffset = 100;
+                const elementPosition = blogGrid.getBoundingClientRect().top;
+                const offsetPosition = elementPosition + window.pageYOffset - headerOffset;
+                window.scrollTo({
+                    top: offsetPosition,
+                    behavior: "smooth"
+                });
+            }
+        }
+
+        function renderPagination(totalItems) {
+            paginationContainer.innerHTML = '';
+            const totalPages = Math.ceil(totalItems / ITEMS_PER_PAGE);
+
+            if (totalPages <= 1) return;
+
+            // Previous Button
+            const prevBtn = document.createElement('a');
+            prevBtn.href = "javascript:void(0)";
+            prevBtn.textContent = "< 前へ";
+            prevBtn.className = 'pagination-btn pagination-nav';
+            if (currentPage === 1) {
+                prevBtn.classList.add('disabled');
+            } else {
+                prevBtn.onclick = () => {
+                    currentPage--;
+                    renderBlog(currentPage);
+                };
+            }
+            paginationContainer.appendChild(prevBtn);
+
+            // Page Numbers
+            // Page Numbers
+            let maxButtons = 10;
+            let startPage = Math.max(1, currentPage - Math.floor(maxButtons / 2));
+            let endPage = startPage + maxButtons - 1;
+
+            if (endPage > totalPages) {
+                endPage = totalPages;
+                startPage = Math.max(1, endPage - maxButtons + 1);
+            }
+
+            for (let i = startPage; i <= endPage; i++) {
+                const btn = document.createElement('a');
+                btn.href = "javascript:void(0)";
+                btn.textContent = i;
+                btn.className = 'pagination-btn';
+                if (i === currentPage) {
+                    btn.classList.add('active');
+                }
+                btn.onclick = () => {
+                    currentPage = i;
+                    renderBlog(currentPage);
+                };
+                paginationContainer.appendChild(btn);
+            }
+
+            // Next Button
+            const nextBtn = document.createElement('a');
+            nextBtn.href = "javascript:void(0)";
+            nextBtn.textContent = "次へ >";
+            nextBtn.className = 'pagination-btn pagination-nav';
+            if (currentPage === totalPages) {
+                nextBtn.classList.add('disabled');
+            } else {
+                nextBtn.onclick = () => {
+                    currentPage++;
+                    renderBlog(currentPage);
+                };
+            }
+            paginationContainer.appendChild(nextBtn);
+        }
+
+        // Initial Render
+        // Listen for resize to update card classes dynamically (optional but good for testing)
+        window.addEventListener('resize', () => {
+            renderBlog(currentPage);
+        });
+
+        renderBlog(currentPage);
+
+        // Initialize Ranking
+        if (typeof renderRanking === 'function') {
+            renderRanking('sidebar-ranking-list', 5, 'sidebar');
+        }
+    </script>
+    <script src="js/mobile_menu.js"></script>
+    <script src='js/analytics.js'></script>
+
+    <!-- STICKY FOOTER CTA -->
+    <div id="sticky-footer">
+        <div class="sticky-container">
+            <div class="sticky-badge">⚠️定員になり次第終了します</div>
+            <a href="https://l.salons.jp/reservations/create?shopId=9f9d6fe1-f322-4a07-8e58-96545ea62701&menuId=RSV0015"
+                target="_blank" class="sticky-btn-reserve js-reserve-link">
+                <span class="sticky-main-text-large">今すぐ空き状況を確認する →</span>
+                <span class="sticky-sub-text-small">24時間WEB予約受付中</span>
+            </a>
+        </div>
+    </div>
+
+    <script src="js/sticky_cta.js"></script>
+</body>
+
+</html>

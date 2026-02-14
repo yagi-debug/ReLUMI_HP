@@ -1,0 +1,120 @@
+/* ====================================================
+   FINAL CTA FIX (V4): Full Width, Red Bubble, No Padding
+   ==================================================== */
+
+/* 1. Reset Parent Container */
+#sticky-footer {
+    position: fixed !important;
+    bottom: 0 !important;
+    left: 0 !important;
+    width: 100% !important;
+    z-index: 9999 !important;
+    padding: 0 !important;
+    margin: 0 !important;
+    background: transparent !important;
+    pointer-events: none;
+    /* Allow clicks through empty areas if any */
+    display: none;
+    /* Toggled by JS */
+    justify-content: center !important;
+    align-items: flex-end !important;
+}
+
+#sticky-footer.is-visible {
+    display: flex !important;
+}
+
+/* 2. Full Width Container */
+.sticky-container {
+    position: relative !important;
+    width: 100% !important;
+    max-width: 100% !important;
+    box-sizing: border-box !important;
+    background: rgba(255, 255, 255, 0.98) !important;
+    border-top: 1px solid #ddd !important;
+    box-shadow: 0 -4px 15px rgba(0, 0, 0, 0.15) !important;
+    padding: 20px 15px 20px !important;
+    /* Top padding creates space for badge */
+    margin: 0 !important;
+    border-radius: 0 !important;
+    pointer-events: auto !important;
+    display: flex !important;
+    flex-direction: column !important;
+    align-items: center !important;
+    overflow: visible !important;
+    /* CRITICAL for badge visibility */
+}
+
+/* 3. Red Speech Bubble Badge */
+.sticky-badge {
+    position: absolute !important;
+    top: -20px !important;
+    /* Floats above container */
+    left: 50% !important;
+    transform: translateX(-50%) !important;
+    background: #ff0000 !important;
+    /* Urgent Red */
+    color: #fff !important;
+    font-size: 0.9rem !important;
+    font-weight: bold !important;
+    padding: 6px 18px !important;
+    border-radius: 50px !important;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.3) !important;
+    white-space: nowrap !important;
+    z-index: 10002 !important;
+    display: block !important;
+    line-height: 1.2 !important;
+}
+
+/* Triangle for Speech Bubble */
+.sticky-badge::after {
+    content: '' !important;
+    position: absolute !important;
+    bottom: -6px !important;
+    left: 50% !important;
+    transform: translateX(-50%) !important;
+    width: 0 !important;
+    height: 0 !important;
+    border-left: 6px solid transparent !important;
+    border-right: 6px solid transparent !important;
+    border-top: 6px solid #ff0000 !important;
+}
+
+/* 4. Button Design */
+.sticky-btn-reserve {
+    display: flex !important;
+    flex-direction: column !important;
+    align-items: center !important;
+    justify-content: center !important;
+    width: 100% !important;
+    max-width: 100% !important;
+    /* Gradient Green */
+    background: linear-gradient(135deg, #00b894, #009174) !important;
+    color: white !important;
+    text-decoration: none !important;
+    border-radius: 8px !important;
+    /* Slightly rounded button */
+    padding: 12px 0 !important;
+    box-shadow: 0 4px 10px rgba(0, 184, 148, 0.4) !important;
+    transition: transform 0.2s !important;
+}
+
+.sticky-btn-reserve:active {
+    transform: scale(0.98) !important;
+}
+
+/* 5. Typography */
+.sticky-main-text-large {
+    font-size: 1.25rem !important;
+    font-weight: bold !important;
+    line-height: 1.3 !important;
+    display: block !important;
+}
+
+.sticky-sub-text-small {
+    font-size: 0.75rem !important;
+    opacity: 0.95 !important;
+    display: block !important;
+    font-weight: normal !important;
+    margin-top: 2px !important;
+}

@@ -1,0 +1,457 @@
+﻿<!DOCTYPE html>
+<html lang="ja">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>美容整体ReLUMI - 天王寺の美姿勢×自律神経ケアサロン</title>
+    <link rel="stylesheet" href="css/style.css?v=20260109_020031">
+
+    <!-- Google tag (gtag.js) -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-709ZJCF1RT"></script>
+    <script>
+        window.dataLayer = window.dataLayer || [];
+        function gtag() { dataLayer.push(arguments); }
+        gtag('js', new Date());
+
+        gtag('config', 'G-709ZJCF1RT');
+    </script>
+
+    <style>
+        .ib {
+            display: inline-block;
+        }
+
+        @media (max-width: 768px) {
+            .pc-br {
+                display: none;
+            }
+
+            /* Hide hard break on mobile to let flex/inline-block flow */
+        }
+
+        /* CRITICAL MOBILE FIX: Force tighter line height */
+        @media (max-width: 768px) {
+            .message-heading {
+                font-size: 1.35rem !important;
+                line-height: 1.6 !important;
+                /* Slightly looser for semantic chunks to breathe */
+                margin-bottom: 20px !important;
+                padding: 0 10px;
+            }
+
+            .message-body p {
+                line-height: 1.6 !important;
+                /* Improve readability */
+                font-size: 1.0rem !important;
+                text-align: left !important;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <!-- Global Navigation -->
+    <nav class="global-nav">
+        <div class="nav-container">
+            <a href="index.html" class="nav-logo">美容整体 ReLUMI</a>
+            <ul class="nav-links">
+                <li><a href="index.html">ホーム</a></li>
+                <li><a href="concept.html">コンセプト</a></li>
+                <li><a href="menu.html">メニュー</a></li>
+                <li><a href="first_visit.html">初めての方へ</a></li>
+                <li><a href="voice.html">ビフォーアフター</a></li>
+                <li><a href="faq.html">よくある質問</a></li>
+                <li><a href="blog.html">ブログ</a></li>
+                <li><a href="https://l.salons.jp/reservations/create?shopId=9f9d6fe1-f322-4a07-8e58-96545ea62701&menuId=RSV0015"
+                        class="nav-btn-link js-reserve-link" target="_blank">ご予約</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Mobile Logo (Added) -->
+    <div class="mobile-logo" style="position: absolute; top: 15px; left: 20px; z-index: 1001;">
+        <a href="index.html"
+            style="font-size: 1.2rem; font-weight: bold; color: #333; text-decoration: none; font-family: var(--font-secondary);">美容整体
+            ReLUMI</a>
+    </div>
+
+    <!-- Mobile Navigation Toggle (Hamburger) -->
+    <div class="mobile-menu-btn" id="mobile-menu-btn">
+        <span></span>
+        <span></span>
+        <span></span>
+    </div>
+
+    <!-- Mobile Menu Overlay -->
+    <div class="mobile-menu-overlay" id="mobile-menu-overlay">
+        <div class="mobile-menu-close" id="mobile-menu-close">&times;</div>
+        <ul class="mobile-menu-links">
+            <li><a href="index.html">ホーム</a></li>
+            <li><a href="concept.html">コンセプト</a></li>
+            <li><a href="menu.html">メニュー</a></li>
+            <li><a href="first_visit.html">初めての方へ</a></li>
+            <li><a href="voice.html">ビフォーアフター</a></li>
+            <li><a href="faq.html">よくある質問</a></li>
+            <li><a href="blog.html">ブログ</a></li>
+            <li><a href="https://l.salons.jp/reservations/create?shopId=9f9d6fe1-f322-4a07-8e58-96545ea62701&menuId=RSV0015"
+                    class="mobile-menu-reserve js-reserve-link" target="_blank">ご予約</a></li>
+        </ul>
+    </div>
+
+    <!-- Hero Section -->
+    <header class="hero">
+        <picture>
+            <source media="(max-width: 768px)" srcset="images/hero_sp.png?v=FixHeroNew01">
+            <img src="images/hero_pc.png?v=FixHeroNew01" alt="マッサージは卒業！頑張る女性のための美容整体 姿勢×美容×自律神経ケア ReLUMI"
+                class="hero-bg">
+        </picture>
+    </header>
+
+
+
+
+
+    <!-- Daily Limit Announcement -->
+    <div
+        style="width: 100%; background-color: #f9f9f9; text-align: center; padding-top: 20px; font-weight: bold; font-size: 1.1rem; color: #d32f2f; letter-spacing: 0.1em;">
+        ＼1日限定2名様／
+    </div>
+
+    <!-- FV CTA Banner -->
+    <div class="fv-cta" style="width: 100%; background-color: #f9f9f9; padding: 20px 0;">
+        <div class="container" style="padding: 0; max-width: 600px; margin: 0 auto;">
+            <a href="https://l.salons.jp/reservations/create?shopId=9f9d6fe1-f322-4a07-8e58-96545ea62701&menuId=RSV0015"
+                target="_blank"
+                style="display: block; transition: opacity 0.3s; box-shadow: 0 4px 10px rgba(0,0,0,0.1);">
+                <img src="images/fv_cta_banner.png" alt="初回限定コース予約" style="width: 100%; height: auto; display: block;">
+            </a>
+        </div>
+    </div>
+
+    <!-- Concept Teaser -->
+    <section class="teaser-section teaser-bg-gray">
+        <div class="container">
+            <div class="teaser-row">
+                <div class="teaser-image">
+                    <img src="images/concept-teaser.jpg" alt="Concept Image">
+                </div>
+                <div class="teaser-text">
+                    <span class="teaser-label">コンセプト</span>
+                    <h2 class="teaser-head">「癒やし」の、その先へ。<br>ただ揉むだけの時間は、もう終わりにしませんか。</h2>
+                    <p class="teaser-desc">
+                        解剖学に基づいた『深層・美容整体』。<br>
+                        骨のキワに癒着した「不調の根源」へ、深く、正確にアプローチする。<br>
+                        響くような刺激は、あなたの身体が目覚める合図です。
+                    </p>
+                    <a href="concept.html" class="btn-arrow">ReLUMIのこだわり</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Reviews Section (New) -->
+    <section class="reviews-section">
+        <div class="container">
+            <div class="section-title">実際の声をご覧ください</div>
+            <p class="scroll-hint" style="font-weight: bold; color: var(--primary-gold); animation: flash 2s infinite;">
+                ← 横にスクロールしてください →</p>
+
+            <div class="carousel-wrapper">
+                <!-- Navigation Overlays -->
+                <div class="carousel-nav-layer prev"></div>
+                <div class="carousel-nav-layer next"></div>
+
+                <div class="carousel-container">
+                    <div class="carousel-slide">
+                        <img src="images/reviews/review_01.png" alt="Review 1" class="carousel-img">
+                    </div>
+                    <div class="carousel-slide">
+                        <img src="images/reviews/review_02.png" alt="Review 2" class="carousel-img">
+                    </div>
+                    <div class="carousel-slide">
+                        <img src="images/reviews/review_03.png" alt="Review 3" class="carousel-img">
+                    </div>
+                    <div class="carousel-slide">
+                        <img src="images/reviews/review_04.png" alt="Review 4" class="carousel-img">
+                    </div>
+                    <div class="carousel-slide">
+                        <img src="images/reviews/review_05.png" alt="Review 5" class="carousel-img">
+                    </div>
+                    <div class="carousel-slide">
+                        <img src="images/reviews/review_06.png" alt="Review 6" class="carousel-img">
+                    </div>
+                    <div class="carousel-slide">
+                        <img src="images/reviews/review_07.png" alt="Review 7" class="carousel-img">
+                    </div>
+                    <div class="carousel-slide">
+                        <img src="images/reviews/review_08.png" alt="Review 8" class="carousel-img">
+                    </div>
+                    <div class="carousel-slide">
+                        <img src="images/reviews/review_09.png" alt="Review 9" class="carousel-img">
+                    </div>
+                    <div class="carousel-slide">
+                        <img src="images/reviews/review_10.png" alt="Review 10" class="carousel-img">
+                    </div>
+                    <div class="carousel-slide">
+                        <img src="images/reviews/review_11.png" alt="Review 11" class="carousel-img">
+                    </div>
+                    <div class="carousel-slide">
+                        <img src="images/reviews/review_12.png" alt="Review 12" class="carousel-img">
+                    </div>
+                    <div class="carousel-slide">
+                        <img src="images/reviews/review_13.png" alt="Review 13" class="carousel-img">
+                    </div>
+                    <div class="carousel-slide">
+                        <img src="images/reviews/review_14.png" alt="Review 14" class="carousel-img">
+                    </div>
+                    <div class="carousel-slide">
+                        <img src="images/reviews/review_15.png" alt="Review 15" class="carousel-img">
+                    </div>
+                    <div class="carousel-slide">
+                        <img src="images/reviews/review_16.png" alt="Review 16" class="carousel-img">
+                    </div>
+                    <div class="carousel-slide">
+                        <img src="images/reviews/review_17.png" alt="Review 17" class="carousel-img">
+                    </div>
+                    <div class="carousel-slide">
+                        <img src="images/reviews/review_18.png" alt="Review 18" class="carousel-img">
+                    </div>
+                    <div class="carousel-slide">
+                        <img src="images/reviews/review_19.png" alt="Review 19" class="carousel-img">
+                    </div>
+                    <div class="carousel-slide">
+                        <img src="images/reviews/review_20.png" alt="Review 20" class="carousel-img">
+                    </div>
+                    <div class="carousel-slide">
+                        <img src="images/reviews/review_21.png" alt="Review 21" class="carousel-img">
+                    </div>
+                    <div class="carousel-slide">
+                        <img src="images/reviews/review_22.png" alt="Review 22" class="carousel-img">
+                    </div>
+                    <div class="carousel-slide">
+                        <img src="images/reviews/review_23.png" alt="Review 23" class="carousel-img">
+                    </div>
+                    <div class="carousel-slide">
+                        <img src="images/reviews/review_24.png" alt="Review 24" class="carousel-img">
+                    </div>
+                    <div class="carousel-slide">
+                        <img src="images/reviews/review_25.png" alt="Review 25" class="carousel-img">
+                    </div>
+                    <div class="carousel-slide">
+                        <img src="images/reviews/review_26.png" alt="Review 26" class="carousel-img">
+                    </div>
+                    <div class="carousel-slide">
+                        <img src="images/reviews/review_27.png" alt="Review 27" class="carousel-img">
+                    </div>
+                    <div class="carousel-slide">
+                        <img src="images/reviews/review_28.png" alt="Review 28" class="carousel-img">
+                    </div>
+                    <div class="carousel-slide">
+                        <img src="images/reviews/review_29.png" alt="Review 29" class="carousel-img">
+                    </div>
+                    <div class="carousel-slide">
+                        <img src="images/reviews/review_30.png" alt="Review 30" class="carousel-img">
+                    </div>
+                    <div class="carousel-slide">
+                        <img src="images/reviews/review_31.png" alt="Review 31" class="carousel-img">
+                    </div>
+                </div>
+            </div>
+            <!-- End .carousel-wrapper -->
+
+            <!-- Google Reviews Link -->
+            <div style="text-align: center; margin-top: 30px;">
+                <a href="https://maps.app.goo.gl/4A7CKLo4PsN2NRhr7" target="_blank"
+                    style="display: inline-block; background: #fff; color: #DB4437; border: 2px solid #DB4437; padding: 12px 30px; border-radius: 50px; font-weight: bold; text-decoration: none; transition: all 0.3s; box-shadow: 0 2px 5px rgba(0,0,0,0.1);">
+                    <span style="margin-right: 5px;">📍</span>Googleマップで口コミを見る
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Message Section -->
+    <section class="section" style="background-color: #fff; padding: 80px 0;">
+        <div class="container">
+            <div style="max-width: 800px; margin: 0 auto; text-align: center;">
+                <h2 class="message-heading">
+                    <span class="ib">「マッサージで良くならない」と</span><span class="ib">諦める前に、</span><br class="pc-br">
+                    <span class="ib">私たちに一度、</span><span class="ib">あなたのお身体を預けてください。</span>
+                </h2>
+                <div class="message-body">
+                    <p style="margin-bottom: 20px;">
+                        「なぜ、あなたの不調は繰り返されるのか？」<br>
+                        私たちはこれまで、数多くのお客様の不調と向き合ってきました。
+                    </p>
+                    <p style="margin-bottom: 20px;">
+                        その中で確信したことは、<strong
+                            style="background: linear-gradient(transparent 60%, #fff3cd 60%);">「原因に対して、正しいアプローチをすれば、体は必ず変わる」</strong>ということです。<br>
+                        癒やしではなく「結果」にこだわるからこそ、私たちは解剖学に基づいた「骨膜リリース」を提供しています。
+                    </p>
+                    <p>
+                        「その場しのぎ」を繰り返すのは、もう終わりにしましょう。<br>
+                        あなたの身体が本来の機能を取り戻すまで、私たちが責任を持って伴走します。
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Menu Teaser -->
+    <section class="teaser-section">
+        <div class="container">
+            <div class="teaser-row reverse">
+                <div class="teaser-image">
+                    <img src="images/menu.jpg" alt="Menu Image">
+                </div>
+                <div class="teaser-text">
+                    <span class="teaser-label">メニュー・料金</span>
+                    <h2 class="teaser-head">鏡を見るのが楽しみになる<br>オーダーメイド施術</h2>
+                    <p class="teaser-desc">
+                        「姿勢を良くしたい」「顔のむくみを取りたい」「疲れを取りたい」...
+                        当院では、決まったコースだけでなく、その日の状態に合わせたオーダーメイドの施術も可能です。
+                    </p>
+                    <a href="menu.html" class="btn-arrow">メニュー・料金を見る</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+
+    <!-- CTA / Reservation -->
+    <!-- CTA / Reservation (Refined) -->
+
+
+    <!-- News Section (Moved) -->
+    <div class="container" style="margin-top: 60px; margin-bottom: 60px;">
+        <section class="news-section">
+            <div class="news-heading"
+                style="display: flex; justify-content: space-between; align-items: center; border-bottom: 2px solid var(--primary-gold); padding-bottom: 10px; margin-bottom: 20px;">
+                <h2 style="font-size: 1.5rem; margin: 0;">News & Topics</h2>
+                <a href="blog.html" class="btn-arrow" style="font-size: 0.9rem;">一覧を見る</a>
+            </div>
+            <ul class="news-list" id="news-list">
+                <!-- Javascript will load latest posts here -->
+                <li style="text-align:center; padding:20px;">読み込み中...</li>
+            </ul>
+        </section>
+    </div>
+
+    <footer>
+        <div class="footer-inner container">
+            <div style="margin-bottom: 40px;">
+                <!-- Updated Store Name -->
+                <span class="footer-logo-text">美容整体 ReLUMI</span>
+            </div>
+
+            <div class="footer-info-grid">
+                <div class="info-item">
+                    <h4>アクセス</h4>
+                    <p>
+                        大阪府大阪市阿倍野区阿倍野筋1-5-31<br>
+                        アポロビル7F
+                    </p>
+                    <div class="footer-map-container">
+                        <iframe
+                            src="https://maps.google.com/maps?q=%E5%A4%A7%E9%98%AA%E5%BA%9C%E5%A4%A7%E9%98%AA%E5%B8%82%E9%98%BF%E5%80%8D%E9%87%8E%E5%8C%BA%E9%98%BF%E5%80%8D%E9%87%8E%E7%AD%8B1-5-31+%E3%82%A2%E3%83%9D%E3%83%AD%E3%83%93%E3%83%AB7F&t=&z=15&ie=UTF8&iwloc=&output=embed"
+                            frameborder="0" scrolling="no" marginheight="0" marginwidth="0"></iframe>
+                    </div>
+                </div>
+                <!-- Middle Column: Open/Close (Moved to keep structure, or could be merged) -->
+                <div class="info-item">
+                    <h4>営業時間</h4>
+                    <p>10:00 - 19:00<br>定休日なし</p>
+                    <div style="margin-top: 30px;">
+                        <h4 style="margin-bottom: 15px;">お問い合わせ</h4>
+                        <p>ご予約・お問い合わせはLINEから</p>
+                        <a href="https://lin.ee/PQLCJR0" target="_blank" class="btn-line"
+                            style="display:inline-flex; width: 100%; justify-content:center; align-items:center; height:50px; margin-top:10px; font-size:1rem;">LINEで質問する</a>
+                    </div>
+                </div>
+                <div class="info-item">
+                    <h4>公式インスタグラム</h4>
+                    <!-- Option B: Single Post Embed Placeholder -->
+                    <blockquote class="instagram-media"
+                        data-instgrm-permalink="https://www.instagram.com/relumi_tennoji/" data-instgrm-version="14"
+                        style=" background:#FFF; border:0; border-radius:3px; box-shadow:0 0 1px 0 rgba(0,0,0,0.5),0 1px 10px 0 rgba(0,0,0,0.15); margin: 1px; max-width:540px; min-width:326px; padding:0; width:99.375%; width:-webkit-calc(100% - 2px); width:calc(100% - 2px);">
+                        <div style="padding:16px;">
+                            <a href="https://www.instagram.com/relumi_tennoji/"
+                                style=" background:#FFFFFF; line-height:0; padding:0 0; text-align:center; text-decoration:none; width:100%;"
+                                target="_blank">
+                                <div style=" display: flex; flex-direction: row; align-items: center;">
+                                    <div
+                                        style="background-color: #F4F4F4; border-radius: 50%; height: 40px; margin-right: 14px; width: 40px;">
+                                    </div>
+                                    <div
+                                        style="display: flex; flex-direction: column; flex-grow: 1; justify-content: center;">
+                                        <div
+                                            style=" background-color: #F4F4F4; border-radius: 4px; height: 14px; margin-bottom: 6px; width: 100px;">
+                                        </div>
+                                        <div
+                                            style=" background-color: #F4F4F4; border-radius: 4px; height: 14px; width: 60px;">
+                                        </div>
+                                    </div>
+                                </div>
+                                <div style="padding: 19% 0;"></div>
+                                <div style="display:block; height:50px; margin:0 auto 12px; width:50px;"></div>
+                                <div style="padding-top: 8px;">
+                                    <div
+                                        style=" color:#3897f0; font-family:Arial,sans-serif; font-size:14px; font-style:normal; font-weight:550; line-height:18px;">
+                                        View this post on Instagram</div>
+                                </div>
+                                <div style="padding: 12.5% 0;"></div>
+                                <div
+                                    style="display: flex; flex-direction: row; margin-bottom: 14px; align-items: center;">
+                                    <div>
+                                        <div
+                                            style="background-color: #F4F4F4; border-radius: 50%; height: 12.5px; width: 12.5px; transform: translateX(0px) translateY(7px);">
+                                        </div>
+                                        <div
+                                            style="background-color: #F4F4F4; height: 12.5px; transform: rotate(-45deg) translateX(3px) translateY(1px); width: 12.5px; flex-grow: 0; margin-right: 14px; margin-left: 2px;">
+                                        </div>
+                                        <div
+                                            style="background-color: #F4F4F4; border-radius: 50%; height: 12.5px; width: 12.5px; transform: translateX(9px) translateY(-18px);">
+                                        </div>
+                                    </div>
+                                    <div style="margin-left: 8px;">
+                                        <div
+                                            style=" background-color: #F4F4F4; border-radius: 4px; height: 14px; width: 224px;">
+                                        </div>
+                                    </div>
+                                </div>
+                            </a>
+                            <p
+                                style=" color:#c9c8cd; font-family:Arial,sans-serif; font-size:14px; line-height:17px; margin-bottom:0; margin-top:8px; overflow:hidden; padding:8px 0 7px; text-align:center; text-overflow:ellipsis; white-space:nowrap;">
+                                <a href="https://www.instagram.com/relumi_tennoji/"
+                                    style=" color:#c9c8cd; font-family:Arial,sans-serif; font-size:14px; font-style:normal; font-weight:normal; line-height:17px; text-decoration:none;"
+                                    target="_blank">A post shared by 美容整体 ReLUMI (@relumi_tennoji)</a>
+                            </p>
+                        </div>
+                    </blockquote>
+                    <script async src="//www.instagram.com/embed.js"></script>
+                </div>
+            </div>
+
+            <p style="font-size: 0.75rem; color: #666;">&copy; ReLUMI All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <!-- STICKY FOOTER CTA -->
+    <div id="sticky-footer">
+        <a href="https://l.salons.jp/reservations/create?shopId=9f9d6fe1-f322-4a07-8e58-96545ea62701&menuId=RSV0015"
+            target="_blank" class="sticky-btn-reserve js-reserve-link" style="width: 100%;">
+            <span class="sticky-main-text">WEB予約する</span>
+            <span class="sticky-sub-text">空き状況を確認 →</span>
+        </a>
+    </div>
+
+    <script src="js/blog_content.js?v=20260109_020031"></script>
+    <script src="js/top_news.js?v=FixNewsMobile05"></script>
+    <script src="js/mobile_menu.js"></script>
+    <script src="js/sticky_cta.js"></script>
+    <script src="js/carousel.js"></script>
+    <!-- AGENT DEPLOY CHECK -->
+</body>
+
+</html>

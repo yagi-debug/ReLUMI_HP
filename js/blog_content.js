@@ -1,5 +1,45 @@
 ﻿const RAW_POSTS = [
     {
+        "title": "骨膜リリースとは？筋膜リリースとの違いを徹底解説｜天王寺の美容整体ReLUMI",
+        "link": "blog-post.html?id=GEO001",
+        "date": "2026.03.21",
+        "image_url": "images/default_blog.jpg",
+        "excerpt": "骨膜リリースとは、骨の表面を覆う「骨膜」に直接アプローチする施術法です。筋膜リリースとの違い、骨盤矯正との違い、どんな方に向いているかを天王寺の美容整体ReLUMIが徹底解説します。骨膜が硬くなる原因や、ReLUMI独自の骨膜リリース技術の特徴もご紹介。",
+        "category": "専門知識"
+    },
+    {
+        "title": "天王寺で整体を探している方へ｜失敗しないサロン選びの5つのポイント",
+        "link": "blog-post.html?id=GEO002",
+        "date": "2026.03.21",
+        "image_url": "images/default_blog.jpg",
+        "excerpt": "天王寺エリアで整体サロンを探している方に向けて、失敗しない選び方の5つのポイントを解説。国家資格の有無、カウンセリングの丁寧さ、施術方針の明確さなど、プロが教えるチェックリスト。天王寺駅周辺のアクセス情報も。",
+        "category": "専門知識"
+    },
+    {
+        "title": "自律神経の乱れと姿勢の関係｜整体でできること｜天王寺の美容整体ReLUMI",
+        "link": "blog-post.html?id=GEO003",
+        "date": "2026.03.21",
+        "image_url": "images/default_blog.jpg",
+        "excerpt": "自律神経の乱れによる不眠・だるさ・頭痛・冷えは、姿勢の悪さが原因かもしれません。猫背やストレートネックが自律神経に与える影響、整体によるアプローチ、自宅でできるセルフケアを天王寺の美容整体ReLUMIが解説します。",
+        "category": "専門知識"
+    },
+    {
+        "title": "小顔矯正は本当に効果がある？仕組みと持続期間を解説｜天王寺の美容整体ReLUMI",
+        "link": "blog-post.html?id=GEO004",
+        "date": "2026.03.21",
+        "image_url": "images/default_blog.jpg",
+        "excerpt": "小顔矯正の仕組み、効果が出る理由、持続期間の目安、何回で効果が定着するかを正直に解説。頭蓋骨の歪み調整・骨膜の癒着解放・咀嚼筋の緊張緩和の3つのメカニズムを天王寺の美容整体ReLUMIがわかりやすくお伝えします。",
+        "category": "専門知識"
+    },
+    {
+        "title": "肩こり・頭痛が治らない本当の原因｜骨膜からアプローチする理由｜天王寺の美容整体ReLUMI",
+        "link": "blog-post.html?id=GEO005",
+        "date": "2026.03.21",
+        "image_url": "images/default_blog.jpg",
+        "excerpt": "マッサージに通っても肩こり・頭痛がすぐ戻る方へ。原因は筋肉の奥にある「骨膜」かもしれません。骨膜リリースによる改善メカニズム、日常でできる予防法を天王寺の美容整体ReLUMIが解説。根本原因にアプローチする方法をお伝えします。",
+        "category": "専門知識"
+    },
+    {
         "title": "\u8155\u304c\u5f8c\u308d\u306b\u56de\u3089\u306a\u3044\uff01\u305d\u308c\u300c\u96a0\u308c\u4e94\u5341\u80a9\u300d\u306e\u30b5\u30a4\u30f3\u304b\u3082",
         "link": "https://beauty.hotpepper.jp/kr/slnH000757569/blog/bidA108652794.html",
         "date": "2026.01.23",
